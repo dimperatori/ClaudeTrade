@@ -1,0 +1,38 @@
+# ============================================================
+#  Trading App — Python Dependencies
+#  Install: pip install -r requirements.txt
+# ============================================================
+
+# ── Core ─────────────────────────────────────────────────────
+python-dotenv>=1.0.0        # .env file loading
+requests>=2.31.0            # HTTP requests
+
+# ── AI / LLM ─────────────────────────────────────────────────
+anthropic>=0.39.0           # Claude API client
+
+# ── Data & Analysis ──────────────────────────────────────────
+pandas>=2.1.0               # DataFrames for market data
+numpy>=1.26.0               # Numerical computing
+ta>=0.11.0                  # Technical analysis indicators
+
+# ── Broker ───────────────────────────────────────────────────
+pyetrade>=2.1.0             # E*TRADE Python API wrapper
+
+# ── Dashboard ────────────────────────────────────────────────
+streamlit>=1.30.0           # Web dashboard UI
+
+# ── Scheduling & Timezone ────────────────────────────────────
+schedule>=1.2.0             # Job scheduling
+pytz>=2024.1                # Timezone handling (ET)
+
+# ── Terminal & Output ────────────────────────────────────────
+rich>=13.7.0                # Beautiful terminal output
+
+# ── Notifications (optional) ─────────────────────────────────
+twilio>=9.0.0               # SMS alerts (optional)
+
+# ── Testing ──────────────────────────────────────────────────
+pytest>=8.0.0               # Test framework
+pytest-cov>=4.1.0           # Coverage reporting
+
+# ── Note: sqlite3 is part of Python stdlib, no install needed
